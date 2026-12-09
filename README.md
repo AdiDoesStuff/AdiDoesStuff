@@ -18,20 +18,11 @@ Placeholder text
   <a href="https://github.com/AdiDoesStuff">
     <img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Github/github1.svg" alt="GitHub" height="30" />
   </a>
-  <a href="#">
+  <a href="https://www.linkedin.com/in/adityavineeth">
     <img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/LinkedIn/linkedin1.svg" alt="LinkedIn" height="30" />
   </a>
-  <a href="#">
+  <a href="mailto:adityavineethofficial@gmail.com">
     <img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Mail/mail1.svg" alt="Mail" height="30" />
-  </a>
-  <a href="#">
-    <img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Twitter/twitter1.svg" alt="Twitter" height="30" />
-  </a>
-  <a href="#">
-    <img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Instagram/instagram1.svg" alt="Instagram" height="30" />
-  </a>
-  <a href="#">
-    <img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Discord/discord1.svg" alt="Discord" height="30" />
   </a>
 </p>
 
