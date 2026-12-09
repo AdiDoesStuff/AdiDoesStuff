@@ -63,18 +63,6 @@ I take interesting problems and turn them into things people can actually use: A
   </p>
 </div>
 
-## 📊 GitHub metrics
-
-<p align="center">
-  <a href="https://github.com/AdiDoesStuff">
-    <img
-      src="https://raw.githubusercontent.com/AdiDoesStuff/AdiDoesStuff/main/metrics/github-metrics.svg"
-      alt="AdiDoesStuff GitHub metrics"
-      width="100%"
-    />
-  </a>
-</p>
-
 ## 🎮 Contribution arcade
 
 <p align="center">
@@ -93,4 +81,50 @@ I take interesting problems and turn them into things people can actually use: A
       width="100%"
     />
   </picture>
+</p>
+
+## 📊 GitHub stats
+
+<p align="center">
+  <a href="https://github-stats-extended.vercel.app/api/top-langs?username=AdiDoesStuff&amp;langs_count=3&amp;theme=transparent">
+    <img
+      src="https://github-stats-extended.vercel.app/api/top-langs?username=AdiDoesStuff&amp;langs_count=3&amp;theme=transparent"
+      alt="Top languages"
+    />
+  </a>
+  <a href="https://github-stats-extended.vercel.app/api?username=AdiDoesStuff&amp;include_all_commits=true&amp;theme=transparent">
+    <img
+      src="https://github-stats-extended.vercel.app/api?username=AdiDoesStuff&amp;include_all_commits=true&amp;theme=transparent"
+      alt="GitHub stats"
+    />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://git.io/streak-stats">
+    <img
+      src="https://streak-stats.demolab.com?user=AdiDoesStuff&amp;theme=transparent&amp;timezone=IST&amp;date_format=M%20j%5B%2C%20Y%5D"
+      alt="GitHub streak"
+    />
+  </a>
+</p>
+
+## 🎧 Now playing
+
+<p align="center">
+  <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=b9npbo099ra5gg8mrt187qpoc&amp;redirect=true">
+    <img
+      src="https://spotify-github-profile.kittinanx.com/api/view?uid=b9npbo099ra5gg8mrt187qpoc&amp;cover_image=true&amp;theme=novatorem&amp;show_offline=false&amp;background_color=121212&amp;interchange=false&amp;profanity=false&amp;hide_remaster=true&amp;bar_color=53b14f&amp;bar_color_cover=false"
+      alt="spotify-github-profile"
+    />
+  </a>
+</p>
+
+## 💻 LeetCode
+
+<p align="center">
+  <img
+    src="https://leetcard.jacoblin.cool/AdityaVineeth?theme=transparent&amp;font=Bahianita&amp;ext=heatmap"
+    alt="LeetCode Stats"
+  />
 </p>
