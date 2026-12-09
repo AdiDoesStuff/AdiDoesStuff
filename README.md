@@ -136,22 +136,3 @@ give it to Claude and leave it to God
   </a>
 </p>
 
-## LeetCode
-
-<p align="center">
-  <img
-    src="https://leetcard.jacoblin.cool/AdityaVineeth?theme=transparent&amp;font=Bahianita&amp;ext=heatmap"
-    alt="LeetCode Stats"
-  />
-</p>
-
-## Now playing
-
-<p align="center">
-  <a href="https://spotify-github-profile.kittinanx.com/api/view?uid=b9npbo099ra5gg8mrt187qpoc&amp;redirect=true">
-    <img
-      src="https://spotify-github-profile.kittinanx.com/api/view?uid=b9npbo099ra5gg8mrt187qpoc&amp;cover_image=true&amp;theme=novatorem&amp;show_offline=false&amp;background_color=121212&amp;interchange=false&amp;profanity=false&amp;hide_remaster=true&amp;bar_color=53b14f&amp;bar_color_cover=false"
-      alt="spotify-github-profile"
-    />
-  </a>
-</p>
