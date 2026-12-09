@@ -1,16 +1,18 @@
-<h1 align="center">Aditya Vineeth</h1>
-
 <p align="center">
   <a href="https://github.com/AdiDoesStuff">
-    <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=A6E22E&center=true&vCenter=true&width=640&height=50&lines=Hi%2C+I'm+Aditya+Vineeth;I+build+AI-powered+tools+that+actually+help;Python+%7C+JavaScript+%7C+RAG+%7C+Simulations;Currently+praying+the+codes+work" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=A6E22E&center=true&vCenter=true&width=640&height=50&lines=Hi%2C+I'm+Aditya+Vineeth;I+try+to+code;Python+%7C+PyTorch+%7C+Flask+%7C+RAG+%7C+OpenCV" alt="Typing SVG" />
   </a>
 </p>
 
-## About me
-
-give it to Claude and leave it to God
-
-## Socials
+<div align="center">
+  <table>
+    <tr>
+      <td align="center">
+        <i>❝ give it to Claude and leave it to God ❞</i>
+      </td>
+    </tr>
+  </table>
+</div>
 
 <p align="center">
   <a href="https://github.com/AdiDoesStuff">
@@ -112,27 +114,26 @@ give it to Claude and leave it to God
 
 ## GitHub stats
 
-<p align="center">
-  <a href="https://github-stats-extended.vercel.app/api/top-langs?username=AdiDoesStuff&amp;langs_count=3&amp;theme=transparent">
+<div align="center">
+  <a href="https://github-stats-extended.vercel.app/api?username=AdiDoesStuff&include_all_commits=true&theme=transparent">
     <img
-      src="https://github-stats-extended.vercel.app/api/top-langs?username=AdiDoesStuff&amp;langs_count=3&amp;theme=transparent"
-      alt="Top languages"
-    />
-  </a>
-  <a href="https://github-stats-extended.vercel.app/api?username=AdiDoesStuff&amp;include_all_commits=true&amp;theme=transparent">
-    <img
-      src="https://github-stats-extended.vercel.app/api?username=AdiDoesStuff&amp;include_all_commits=true&amp;theme=transparent"
+      height="165"
+      src="https://github-stats-extended.vercel.app/api?username=AdiDoesStuff&include_all_commits=true&theme=transparent"
       alt="GitHub stats"
     />
   </a>
-</p>
-
-<p align="center">
+  <a href="https://github-stats-extended.vercel.app/api/top-langs?username=AdiDoesStuff&langs_count=3&theme=transparent">
+    <img
+      height="165"
+      src="https://github-stats-extended.vercel.app/api/top-langs?username=AdiDoesStuff&langs_count=3&theme=transparent"
+      alt="Top languages"
+    />
+  </a>
+  <br />
   <a href="https://git.io/streak-stats">
     <img
-      src="https://streak-stats.demolab.com?user=AdiDoesStuff&amp;theme=transparent&amp;timezone=IST&amp;date_format=M%20j%5B%2C%20Y%5D"
+      src="https://streak-stats.demolab.com?user=AdiDoesStuff&theme=transparent&timezone=IST&date_format=M%20j%5B%2C%20Y%5D"
       alt="GitHub streak"
     />
   </a>
-</p>
-
+</div>
