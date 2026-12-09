@@ -33,21 +33,24 @@ I take interesting problems and turn them into things people can actually use: A
 ## 🛠️ Tech stack
 
 <div align="center">
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="https://skillicons.dev/icons?i=python%2Cjs%2Chtml%2Ccss%2Cflask%2Csqlite%2Copencv%2Cscikitlearn%2Cpytorch%2Cgit%2Cgithub%2Cvscode&amp;perline=6&amp;theme=dark"
-    />
-    <source
-      media="(prefers-color-scheme: light)"
-      srcset="https://skillicons.dev/icons?i=python%2Cjs%2Chtml%2Ccss%2Cflask%2Csqlite%2Copencv%2Cscikitlearn%2Cpytorch%2Cgit%2Cgithub%2Cvscode&amp;perline=6&amp;theme=light"
-    />
+  <p>
+    <img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Python/python1.svg" alt="Python" height="30" />
+    <img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Javascript/javascript1.svg" alt="JavaScript" height="30" />
+    <img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/HTML/html1.svg" alt="HTML" height="30" />
+    <img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/CSS/css1.svg" alt="CSS" height="30" />
+    <br />
+    <img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Flask/flask1.svg" alt="Flask" height="30" />
+    <img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/SQLite/sqlite1.svg" alt="SQLite" height="30" />
+    <img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/PyTorch/pytorch1.svg" alt="PyTorch" height="30" />
+    <img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Git/git1.svg" alt="Git" height="30" />
+    <br />
+    <img src="https://ziadoua.github.io/m3-Markdown-Badges/badges/Github/github1.svg" alt="GitHub" height="30" />
     <img
-      src="https://skillicons.dev/icons?i=python,js,html,css,flask,sqlite,opencv,scikitlearn,pytorch,git,github,vscode&amp;perline=6&amp;theme=light"
-      alt="Python, JavaScript, HTML, CSS, Flask, SQLite, OpenCV, scikit-learn, PyTorch, Git, GitHub, and VS Code"
-      width="360"
+      src="https://ziadoua.github.io/m3-Markdown-Badges/badges/VisualStudioCode/visualstudiocode1.svg"
+      alt="VS Code"
+      height="30"
     />
-  </picture>
+  </p>
 
   <p>
     <a href="https://streamlit.io">
@@ -59,7 +62,7 @@ I take interesting problems and turn them into things people can actually use: A
   </p>
 
   <p>
-    <sub><strong>Also working with</strong><br />ChromaDB · Pandas · NumPy · SciPy · Gemini · Groq · YOLO11 · Edge-TTS</sub>
+    <sub><strong>Also working with</strong><br />OpenCV · scikit-learn · ChromaDB · Pandas · NumPy · SciPy · Gemini · Groq · YOLO11 · Edge-TTS</sub>
   </p>
 </div>
 
