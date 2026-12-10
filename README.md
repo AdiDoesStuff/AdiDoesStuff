@@ -4,15 +4,6 @@
   </a>
 </p>
 
-<div align="center">
-  <table>
-    <tr>
-      <td align="center">
-        <i>❝ give it to Claude and leave it to God ❞</i>
-      </td>
-    </tr>
-  </table>
-</div>
 
 <p align="center">
   <a href="https://github.com/AdiDoesStuff">
