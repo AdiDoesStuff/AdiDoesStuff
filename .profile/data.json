@@ -1,0 +1,257 @@
+{
+ "key": "f0a25fd0",
+ "stars": 3,
+ "contributions": 308,
+ "repos": 10,
+ "followers": 13,
+ "languages": [
+  [
+   "Python",
+   928677
+  ],
+  [
+   "JavaScript",
+   648312
+  ],
+  [
+   "HTML",
+   185860
+  ],
+  [
+   "CSS",
+   89519
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 0,
+    "day": 29,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 30,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 1,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 2,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 3,
+    "today": false
+   },
+   {
+    "c": 2,
+    "day": 4,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 5,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 1,
+    "day": 6,
+    "today": false
+   },
+   {
+    "c": 5,
+    "day": 7,
+    "today": false
+   },
+   {
+    "c": 2,
+    "day": 8,
+    "today": false
+   },
+   {
+    "c": 14,
+    "day": 9,
+    "today": false
+   },
+   {
+    "c": 3,
+    "day": 10,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 11,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 12,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 1,
+    "day": 13,
+    "today": true
+   },
+   null,
+   null,
+   null,
+   null,
+   null,
+   null
+  ]
+ ],
+ "streak": {
+  "current": 1,
+  "longest": 5
+ },
+ "pins": [
+  {
+   "name": "Agro-Vision",
+   "url": "https://github.com/AdiDoesStuff/Agro-Vision",
+   "text": "A comprehensive AI system designed for detecting and analyzing crop diseases from drone imagery. This project enables precision agriculture through pixel-level disease identification, detailed affected area calculations, automated fertilizer recommendations, and temporal health trend analysis.",
+   "fork": true,
+   "stars": 1,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "deskreject-guard",
+   "url": "https://github.com/AdiDoesStuff/deskreject-guard",
+   "text": "",
+   "fork": true,
+   "stars": 1,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "StudentHelper",
+   "url": "https://github.com/AdiDoesStuff/StudentHelper",
+   "text": "StudentHelper is an AI-powered study platform that organizes PDFs by syllabus topics, generates MCQ tests with RAG and Gemini, provides topic-wise study material, tracks test history, and diagnoses learning gaps using performance analytics.",
+   "fork": false,
+   "stars": 1,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "The-Algorithm-Laboratory-and-Comparative-Simulation-Suite",
+   "url": "https://github.com/AdiDoesStuff/The-Algorithm-Laboratory-and-Comparative-Simulation-Suite",
+   "text": "An interactive algorithm visualization suite to explore sorting and pathfinding algorithms in real time. Experiment, compare, and deepen your understanding of their key differences and how they behave.",
+   "fork": false,
+   "stars": 1,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "TheSafeExit",
+   "url": "https://github.com/AdiDoesStuff/TheSafeExit",
+   "text": "Is your building easy to run out of in case of an emergency?  Our project checks that and uses markov chain, pde and more for accurate stochastic modelling, with heatmaps for critical areas.",
+   "fork": false,
+   "stars": 1,
+   "language": "Python",
+   "topics": []
+  }
+ ],
+ "all": [
+  {
+   "name": "deskreject-guard",
+   "url": "https://github.com/AdiDoesStuff/deskreject-guard",
+   "text": "",
+   "fork": true,
+   "stars": 1,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "TheSafeExit",
+   "url": "https://github.com/AdiDoesStuff/TheSafeExit",
+   "text": "Is your building easy to run out of in case of an emergency?  Our project checks that and uses markov chain, pde and more for accurate stochastic modelling, with heatmaps for critical areas.",
+   "fork": false,
+   "stars": 1,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "StudentHelper",
+   "url": "https://github.com/AdiDoesStuff/StudentHelper",
+   "text": "StudentHelper is an AI-powered study platform that organizes PDFs by syllabus topics, generates MCQ tests with RAG and Gemini, provides topic-wise study material, tracks test history, and diagnoses learning gaps using performance analytics.",
+   "fork": false,
+   "stars": 1,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "Agro-Vision",
+   "url": "https://github.com/AdiDoesStuff/Agro-Vision",
+   "text": "A comprehensive AI system designed for detecting and analyzing crop diseases from drone imagery. This project enables precision agriculture through pixel-level disease identification, detailed affected area calculations, automated fertilizer recommendations, and temporal health trend analysis.",
+   "fork": true,
+   "stars": 1,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "The-Algorithm-Laboratory-and-Comparative-Simulation-Suite",
+   "url": "https://github.com/AdiDoesStuff/The-Algorithm-Laboratory-and-Comparative-Simulation-Suite",
+   "text": "An interactive algorithm visualization suite to explore sorting and pathfinding algorithms in real time. Experiment, compare, and deepen your understanding of their key differences and how they behave.",
+   "fork": false,
+   "stars": 1,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "spicetify-lucid-196",
+   "url": "https://github.com/AdiDoesStuff/spicetify-lucid-196",
+   "text": "A Dynamic, Highly Customizable Spicetify theme inspired by Bloom and Microsoft Fluent Design.",
+   "fork": true,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "AdiDoesStuff",
+   "url": "https://github.com/AdiDoesStuff/AdiDoesStuff",
+   "text": "readme time.",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "edit-issue-7705",
+   "url": "https://github.com/AdiDoesStuff/edit-issue-7705",
+   "text": "Make changes to FMHY",
+   "fork": true,
+   "stars": 0,
+   "language": "JavaScript",
+   "topics": []
+  },
+  {
+   "name": "marketplace",
+   "url": "https://github.com/AdiDoesStuff/marketplace",
+   "text": "Download extensions and themes directly from Spicetify, forked to fix an issue",
+   "fork": true,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "first-contributions-adi",
+   "url": "https://github.com/AdiDoesStuff/first-contributions-adi",
+   "text": "🚀✨ Help beginners to contribute to open source projects (doing my first contribution)",
+   "fork": true,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  }
+ ]
+}
