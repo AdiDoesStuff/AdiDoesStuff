@@ -1,0 +1,322 @@
+{
+  "version": 1,
+  "login": "AdiDoesStuff",
+  "seed": "#AD3C37",
+  "seedFromAvatar": true,
+  "scheme": "tonalSpot",
+  "motion": true,
+  "iconFill": true,
+  "order": [
+    "hero",
+    "socials",
+    "about",
+    "stack",
+    "projects",
+    "stats",
+    "streak",
+    "wave",
+    "buttons"
+  ],
+  "hidden": [],
+  "hero": {
+    "greeting": "Yo, I'm",
+    "name": "Aditya Vineeth",
+    "subtitle": "I try to code: PyTorch, Flask, RAG, OpenCV",
+    "typing": true,
+    "avatarShape": "pill",
+    "chips": [
+      {
+        "icon": "location_on",
+        "label": "Coimbatore, India"
+      },
+      {
+        "icon": "psychology",
+        "label": "AI / ML and CV"
+      }
+    ]
+  },
+  "about": {
+    "title": "About me",
+    "items": [
+      {
+        "icon": "psychology",
+        "label": "Building RAG, machine-learning and computer-vision apps"
+      },
+      {
+        "icon": "school",
+        "label": "Adaptive learning tools and algorithm visualisers"
+      },
+      {
+        "icon": "hub",
+        "label": "Simulations: Markov chains, Monte Carlo, diffusion"
+      },
+      {
+        "icon": "group",
+        "label": "Team builds: Agro-Vision and DeskReject Guard"
+      }
+    ]
+  },
+  "stack": {
+    "title": "Tech stack",
+    "groups": [
+      {
+        "title": "Languages",
+        "items": [
+          {
+            "icon": "brand:python",
+            "label": "Python"
+          },
+          {
+            "icon": "brand:openjdk",
+            "label": "Java"
+          },
+          {
+            "icon": "brand:javascript",
+            "label": "JavaScript"
+          },
+          {
+            "icon": "brand:cplusplus",
+            "label": "C++"
+          },
+          {
+            "icon": "function",
+            "label": "MATLAB"
+          },
+          {
+            "icon": "brand:html5",
+            "label": "HTML5"
+          },
+          {
+            "icon": "brand:css",
+            "label": "CSS"
+          }
+        ]
+      },
+      {
+        "title": "AI / ML",
+        "items": [
+          {
+            "icon": "brand:pytorch",
+            "label": "PyTorch"
+          },
+          {
+            "icon": "brand:scikitlearn",
+            "label": "scikit-learn"
+          },
+          {
+            "icon": "brand:langchain",
+            "label": "LangChain"
+          },
+          {
+            "icon": "brand:huggingface",
+            "label": "Sentence-Transformers"
+          }
+        ]
+      },
+      {
+        "title": "Computer vision",
+        "items": [
+          {
+            "icon": "brand:ultralytics",
+            "label": "YOLO / Ultralytics"
+          },
+          {
+            "icon": "brand:opencv",
+            "label": "OpenCV"
+          },
+          {
+            "icon": "brand:roboflow",
+            "label": "Roboflow"
+          }
+        ]
+      },
+      {
+        "title": "Data and analytics",
+        "items": [
+          {
+            "icon": "brand:pandas",
+            "label": "Pandas"
+          },
+          {
+            "icon": "brand:numpy",
+            "label": "NumPy"
+          },
+          {
+            "icon": "brand:scipy",
+            "label": "SciPy"
+          },
+          {
+            "icon": "brand:plotly",
+            "label": "Plotly"
+          },
+          {
+            "icon": "bar_chart",
+            "label": "Matplotlib"
+          }
+        ]
+      },
+      {
+        "title": "Backend, web and databases",
+        "items": [
+          {
+            "icon": "brand:flask",
+            "label": "Flask"
+          },
+          {
+            "icon": "brand:streamlit",
+            "label": "Streamlit"
+          },
+          {
+            "icon": "brand:sqlite",
+            "label": "SQLite"
+          },
+          {
+            "icon": "database",
+            "label": "ChromaDB"
+          }
+        ]
+      },
+      {
+        "title": "AI APIs",
+        "items": [
+          {
+            "icon": "brand:googlegemini",
+            "label": "Gemini API"
+          },
+          {
+            "icon": "bolt",
+            "label": "Groq"
+          },
+          {
+            "icon": "record_voice_over",
+            "label": "Edge-TTS"
+          },
+          {
+            "icon": "brand:googletranslate",
+            "label": "Google Translate"
+          }
+        ]
+      },
+      {
+        "title": "Hardware and edge",
+        "items": [
+          {
+            "icon": "brand:raspberrypi",
+            "label": "Raspberry Pi"
+          },
+          {
+            "icon": "brand:arduino",
+            "label": "Arduino"
+          },
+          {
+            "icon": "brand:espressif",
+            "label": "ESP32"
+          }
+        ]
+      },
+      {
+        "title": "Quantum and tools",
+        "items": [
+          {
+            "icon": "brand:qiskit",
+            "label": "Qiskit"
+          },
+          {
+            "icon": "brand:googlecolab",
+            "label": "Google Colab"
+          },
+          {
+            "icon": "brand:tampermonkey",
+            "label": "Tampermonkey"
+          }
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "source": "manual",
+    "repos": [
+      "StudentHelper",
+      "The-Algorithm-Laboratory-and-Comparative-Simulation-Suite",
+      "TheSafeExit",
+      "Agro-Vision",
+      "deskreject-guard"
+    ],
+    "overrides": {
+      "StudentHelper": {
+        "text": "Adaptive learning with syllabus-aware RAG quizzes and learning-gap diagnostics.",
+        "icon": "school"
+      },
+      "The-Algorithm-Laboratory-and-Comparative-Simulation-Suite": {
+        "text": "Interactive lab for sorting, pathfinding, trees and hashing, with quizzes.",
+        "icon": "account_tree"
+      },
+      "TheSafeExit": {
+        "text": "Markov-chain crowd evacuation and layout comparison. Not a real-world predictor.",
+        "icon": "hub"
+      },
+      "Agro-Vision": {
+        "text": "YOLO11 + OpenCV crop-disease detection with severity heatmaps and voice reports.",
+        "icon": "eco"
+      },
+      "deskreject-guard": {
+        "text": "Offline pre-submission auditor for anonymity, formatting and compliance issues.",
+        "icon": "fact_check"
+      }
+    },
+    "empty": "No description yet.",
+    "fork": "Team fork"
+  },
+  "stats": {
+    "title": "GitHub activity",
+    "stars": "Stars earned",
+    "contributions": "Contributions this year",
+    "repos": "Public repos",
+    "followers": "Followers",
+    "calendar": "Last 21 days",
+    "weekdays": "SMTWTFS",
+    "languages": "Languages across my repositories",
+    "showLanguages": true
+  },
+  "streak": {
+    "title": "Streak",
+    "current": "Current streak",
+    "longest": "Longest this year",
+    "days": "days"
+  },
+  "socials": {
+    "items": [
+      {
+        "icon": "brand:github",
+        "url": "https://github.com/AdiDoesStuff"
+      },
+      {
+        "icon": "brand:linkedin",
+        "url": "https://www.linkedin.com/in/adityavineeth"
+      },
+      {
+        "icon": "brand:gmail",
+        "url": "mailto:adityavineethofficial@gmail.com"
+      }
+    ],
+    "variant": "chip",
+    "fill": "tonal",
+    "card": true
+  },
+  "buttons": {
+    "items": [
+      {
+        "icon": "mail",
+        "label": "Get in touch",
+        "url": "mailto:adityavineethofficial@gmail.com",
+        "style": "filled"
+      },
+      {
+        "icon": "book_2",
+        "label": "All repositories",
+        "url": "https://github.com/AdiDoesStuff?tab=repositories",
+        "style": "tonal"
+      }
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+name: Expressive Profile
+
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - profile.json
+      - .profile/icons.json
+      - .profile/galaga.html
+      - .github/workflows/expressive-profile.yml
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: metawka/expressive-profile@v1
+        with:
+          token: ${{ secrets.PROFILE_TOKEN || github.token }}
+
+      # The action rewrites README.md on every run, so re-insert the
+      # Galaga contribution graph (kept in .profile/galaga.html) after the streak card.
+      - name: Add Galaga contribution graph
+        run: |
+          python3 - <<'PY'
+          import re
+          readme = open("README.md", encoding="utf-8").read()
+          snippet = open(".profile/galaga.html", encoding="utf-8").read().strip()
+          if "galaga-contribution-graph" not in readme:
+              pat = re.compile(r'(<picture><source[^>]*assets/streak-dark\.svg.*?</picture>)', re.S)
+              if pat.search(readme):
+                  readme = pat.sub(lambda m: m.group(1) + "\n\n" + snippet, readme, count=1)
+                  open("README.md", "w", encoding="utf-8").write(readme)
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git diff --cached --quiet || (git commit -m "Add Galaga contribution graph" && git push)
