@@ -1,9 +1,9 @@
 {
- "key": "251ccb0e",
- "stars": 3,
+ "key": "e6e9bab8",
+ "stars": 4,
  "contributions": 316,
  "repos": 11,
- "followers": 13,
+ "followers": 14,
  "languages": [
   [
    "Python",
@@ -151,7 +151,7 @@
    "url": "https://github.com/AdiDoesStuff/StudentHelper",
    "text": "StudentHelper is an AI-powered study platform that organizes PDFs by syllabus topics, generates MCQ tests with RAG and Gemini, provides topic-wise study material, tracks test history, and diagnoses learning gaps using performance analytics.",
    "fork": false,
-   "stars": 1,
+   "stars": 2,
    "language": "Python",
    "topics": []
   },
@@ -176,6 +176,15 @@
  ],
  "all": [
   {
+   "name": "StudentHelper",
+   "url": "https://github.com/AdiDoesStuff/StudentHelper",
+   "text": "StudentHelper is an AI-powered study platform that organizes PDFs by syllabus topics, generates MCQ tests with RAG and Gemini, provides topic-wise study material, tracks test history, and diagnoses learning gaps using performance analytics.",
+   "fork": false,
+   "stars": 2,
+   "language": "Python",
+   "topics": []
+  },
+  {
    "name": "deskreject-guard",
    "url": "https://github.com/AdiDoesStuff/deskreject-guard",
    "text": "",
@@ -188,15 +197,6 @@
    "name": "TheSafeExit",
    "url": "https://github.com/AdiDoesStuff/TheSafeExit",
    "text": "Is your building easy to run out of in case of an emergency?  Our project checks that and uses markov chain, pde and more for accurate stochastic modelling, with heatmaps for critical areas.",
-   "fork": false,
-   "stars": 1,
-   "language": "Python",
-   "topics": []
-  },
-  {
-   "name": "StudentHelper",
-   "url": "https://github.com/AdiDoesStuff/StudentHelper",
-   "text": "StudentHelper is an AI-powered study platform that organizes PDFs by syllabus topics, generates MCQ tests with RAG and Gemini, provides topic-wise study material, tracks test history, and diagnoses learning gaps using performance analytics.",
    "fork": false,
    "stars": 1,
    "language": "Python",
