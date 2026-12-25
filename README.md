@@ -18,8 +18,6 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/streak-dark.svg"><img src="assets/streak-light.svg" width="100%" alt="Streak"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AdiDoesStuff/AdiDoesStuff/pacman-output/galaga-contribution-graph-dark.svg"><img src="https://raw.githubusercontent.com/AdiDoesStuff/AdiDoesStuff/pacman-output/galaga-contribution-graph.svg" width="100%" alt="Galaga contribution graph"></picture>
-
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/wave-dark.svg"><img src="assets/wave-light.svg" width="100%" alt=""></picture>
 
 <a href="mailto:adityavineethofficial@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-1-dark.svg"><img src="assets/button-1-light.svg" width="auto" alt="Get in touch"></picture></a>&nbsp;&nbsp;<a href="https://github.com/AdiDoesStuff?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/button-2-dark.svg"><img src="assets/button-2-light.svg" width="auto" alt="All repositories"></picture></a>
